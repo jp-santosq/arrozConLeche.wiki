@@ -19,7 +19,7 @@ Frontend
 Colores/aspectos visuales
 Impaciencia
 
-David Arturo Martinez Muraira
+**David Arturo Martinez Muraira**
 
 Fortalezas
 App development en Unity
