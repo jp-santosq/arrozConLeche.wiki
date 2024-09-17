@@ -1,0 +1,9 @@
+* Sergio Omar Flores García - CV
+** Fortalezas
+- Dedicación a terminar lo que comienzo
+- Desarrollo de Backend
+- Arquitectura de software
+- Afinidad en aprender nuevas tecnologías
+** Debilidades
+- Tendencia a procrastinar
+- Reducir expliaciones a términos simples
