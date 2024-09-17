@@ -6,6 +6,7 @@
 - NodeJS API
 - Conocimientos de ciberseguridad
 - Conocimientos de Linux
+- MySql y MSSQL
 - Trabajo en equipo
 - Liderazgo
 
