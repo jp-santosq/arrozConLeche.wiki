@@ -1,4 +1,4 @@
- #_The Leader_
+ # _The Leader_
 ## Fortaleza
 
 - Creatividad y pensamiento crítico
