@@ -8,7 +8,9 @@ Desarrollamos software de alta calidad con un enfoque en la satisfacción del cl
 
 ## What We Do
 - **Desarrollo de Software a la Medida**: Creamos soluciones personalizadas para cubrir las necesidades específicas de nuestros clientes.
+
 - **Consultoría en Transformación Digital**: Ayudamos a las empresas a adoptar nuevas tecnologías y mejorar sus procesos.
+
 - **Soporte y Mantenimiento**: Ofrecemos servicios continuos para asegurar que nuestras soluciones sigan funcionando sin problemas.
 
 ## Key Projects
