@@ -17,7 +17,7 @@ Desarrollamos software de alta calidad con un enfoque en la satisfacción del cl
 En **arrozConLeche**, trabajamos utilizando la metodología **Agile** para garantizar que nuestros proyectos de software se desarrollen de manera eficiente y flexible. Nuestro enfoque nos permite adaptarnos rápidamente a los cambios y mantener una colaboración constante con nuestros clientes.
 
 ### Nuestro proceso de trabajo:
-- **Sprints**: Organizamos el trabajo en ciclos de desarrollo cortos, llamados sprints, que normalmente duran entre 1 y 2 semanas.
+- **Sprints**: Organizamos el trabajo en ciclos de desarrollo cortos, llamados sprints, que normalmente duran 1 semana
 - **Reuniones diarias (Daily Stand-ups)**: Nos reunimos brevemente cada día para discutir el progreso y los desafíos, asegurando que el equipo esté alineado.
 - **Revisión y Retrospectiva**: Al final de cada sprint, revisamos el trabajo completado con el cliente y reflexionamos sobre el proceso para mejorar continuamente.
 
