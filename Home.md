@@ -13,7 +13,7 @@ Desarrollamos software de alta calidad con un enfoque en la satisfacción del cl
 
 - **Soporte y Mantenimiento**: Ofrecemos servicios continuos para asegurar que nuestras soluciones sigan funcionando sin problemas.
 
-## Key Projects
+## Projects
 - [AWAQ-BIO]:  Biomonitorización en áreas rurales
 
 ---
