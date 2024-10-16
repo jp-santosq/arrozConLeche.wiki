@@ -12,11 +12,7 @@ Desarrollamos software de alta calidad con un enfoque en la satisfacción del cl
 - **Soporte y Mantenimiento**: Ofrecemos servicios continuos para asegurar que nuestras soluciones sigan funcionando sin problemas.
 
 ## Key Projects
-- [Project A](Proyectos/Project-A.md): Desarrollo de plataforma para gestión de tareas.
-- [Project B](Proyectos/Project-B.md): Sistema de automatización de ventas en línea.
-
-## Contact Us
-¿Interesado en trabajar con nosotros? ¡Estamos aquí para ayudarte! Ponte en contacto a través de [info@arrozconleche.com](mailto:info@arrozconleche.com) o visita nuestro sitio web.
+- [AWAQ-BIO]:  Biomonitorización en áreas rurales
 
 ---
 
